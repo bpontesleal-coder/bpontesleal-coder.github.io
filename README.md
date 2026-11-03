@@ -19,12 +19,12 @@
 
 ## Destaques
 
-- **Sem frameworks:** HTML, CSS e JavaScript em um único arquivo, sem etapa de build
+- **Sem frameworks:** HTML, CSS e JavaScript puros (`index.html`, `style.css` e `script.js`), sem etapa de build
 - **Dados do GitHub ao vivo:** linguagens, repositórios e seguidores carregados pela API pública do GitHub, com cache de uma hora
 - **Linha de evolução** que se preenche conforme a página é rolada
 - **Português e inglês**, com troca de idioma sem recarregar a página
 - **Tema claro e escuro**, respeitando a preferência do sistema
-- **Currículo** que pode ser impresso ou salvo em PDF direto do navegador
+- **Currículo em PDF** que abre dentro do site, com opção de baixar
 - **Responsivo e acessível:** navegação por teclado, foco visível e respeito à opção de reduzir animações
 
 ## Seções
@@ -46,7 +46,7 @@
 git clone https://github.com/bpontesleal-coder/bpontesleal-coder.github.io.git
 ```
 
-Abra o `index.html` no navegador. O conteúdo fica nos objetos `T`, `EXP`, `PROJ`, `STEPS`, `CERTS` e `SKILLS`, dentro do próprio `index.html`: para atualizar o portfólio, basta editar esses dados.
+Abra o `index.html` no navegador. Para atualizar o currículo, substitua o arquivo `curriculo-bruna-pontes-leal.pdf`. O conteúdo fica nos objetos `T`, `EXP`, `PROJ`, `STEPS`, `CERTS` e `SKILLS`, no `script.js`: para atualizar o portfólio, basta editar esses dados.
 
 ## Contato
 
