@@ -55,7 +55,7 @@
       copy: 'Clique para copiar', copied: 'E-mail copiado', open: 'Abrir perfil',
       locLabel: 'Localização', loc: 'Petrópolis, RJ · Brasil',
       role2: 'O que fiz', stack: 'Tecnologias',
-      cvTitle: 'Currículo', cvDownload: 'Baixar PDF', cvOpen: 'Abrir em nova aba',
+      cvTitle: 'Currículo', cvDownload: 'Baixar PDF', cvOpen: 'Abrir em nova aba', cvNoPreview: 'Este navegador não mostra o PDF dentro da página. Use os botões abaixo para abrir ou baixar o currículo.',
       close: 'Fechar', menu: 'Abrir menu',
       footer: 'Feito com cuidado em Petrópolis, RJ.',
       themeLight: 'Ativar tema claro', themeDark: 'Ativar tema escuro'
@@ -92,7 +92,7 @@
       copy: 'Click to copy', copied: 'Email copied', open: 'Open profile',
       locLabel: 'Location', loc: 'Petrópolis, RJ · Brazil',
       role2: 'What I did', stack: 'Technologies',
-      cvTitle: 'Résumé (in Portuguese)', cvDownload: 'Download PDF', cvOpen: 'Open in new tab',
+      cvTitle: 'Résumé (in Portuguese)', cvDownload: 'Download PDF', cvOpen: 'Open in new tab', cvNoPreview: 'This browser cannot show the PDF inside the page. Use the buttons below to open or download the résumé.',
       close: 'Close', menu: 'Open menu',
       footer: 'Made with care in Petrópolis, Brazil.',
       themeLight: 'Switch to light theme', themeDark: 'Switch to dark theme'
@@ -628,7 +628,7 @@
     openModal(`
       <span class="tag">${t.cvTitle}</span>
       <h3 id="modalTitle">Bruna Pontes Leal</h3>
-      <iframe class="cv__frame" src="${CV_FILE}" title="${t.cvTitle}"></iframe>
+      ${navigator.pdfViewerEnabled ? `<iframe class="cv__frame" src="${CV_FILE}" title="${t.cvTitle}"></iframe>` : `<p class="modal__lead">${t.cvNoPreview}</p>`}
       <div class="modal__links">
         <a class="btn btn--primary btn--small" href="${CV_FILE}" download>${ICON.down} ${t.cvDownload}</a>
         <a class="btn btn--small" href="${CV_FILE}" target="_blank" rel="noopener">${ICON.ext} ${t.cvOpen}</a>
