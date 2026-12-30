@@ -26,12 +26,12 @@
     pt: {
       nav: [['sobre', 'Sobre'], ['experiencia', 'Experiência'], ['projetos', 'Projetos'], ['evolucao', 'Evolução'], ['habilidades', 'Habilidades'], ['certificados', 'Certificados'], ['contato', 'Contato']],
       status: 'Aberta a oportunidades · híbrido ou remoto',
-      role: 'Desenvolvedora de Software',
-      typed: ['Sistemas web', 'APIs e back-end', 'Automação com IA', 'Pesquisa no LNCC'],
-      lede: 'Estudante de Tecnologia da Informação e Comunicação na Faeterj Petrópolis. Desenvolvo sistemas web, APIs e automações com IA, e uno isso a três anos de experiência em operações de e-commerce.',
+      role: 'Desenvolvedora de Software e Automação',
+      typed: ['Desenvolvimento back-end', 'APIs REST e bancos de dados', 'Automação com IA', 'Pesquisa no LNCC'],
+      lede: 'Estudante de Tecnologia da Informação e Comunicação na Faeterj Petrópolis. Desenvolvo aplicações web, APIs REST e bancos de dados na iniciação científica do LNCC e na PLG Tecnologia, startup que cofundei.',
       ctaProjects: 'Ver projetos', ctaCv: 'Ver currículo', ctaContact: 'Contato',
       chipA: ['Agora', 'Iniciação científica no LNCC'], chipB: ['Base', 'Petrópolis, RJ'],
-      stats: [['8,61', 'CR na graduação'], ['1º', 'lugar no Petrópolis Innovation 2023'], ['3+', 'anos em operações de e-commerce'], ['940', 'na redação do ENEM']],
+      stats: [['LNCC', 'iniciação científica em desenvolvimento web'], ['6', 'projetos de pesquisa, inovação e web'], ['1º', 'lugar no hackathon Petrópolis Innovation 2023'], ['8,61', 'CR em Tecnologia da Informação']],
       aboutEyebrow: 'Sobre', aboutTitle: 'Quem eu sou',
       about: [
         'Sou a <strong>Bruna</strong>, de Petrópolis (RJ). Curso Tecnologia da Informação e Comunicação na Faeterj e gosto de transformar problemas reais em sistemas que funcionam.',
@@ -39,7 +39,7 @@
         'Meu caminho na tecnologia começou cedo, com um hackathon vencido no ensino médio. Desde então, venho somando projetos de inovação, competições e muito código.'
       ],
       factObjective: 'Objetivo', objective: 'Oportunidade em TI: desenvolvimento de software, automação de processos ou suporte técnico.',
-      factEdu: 'Formação', edu: 'Tecnologia da Informação e Comunicação · Faeterj Petrópolis · 3º período (noturno) · previsão dez/2027',
+      factEdu: 'Formação', edu: 'Tecnologia da Informação e Comunicação · Faeterj Petrópolis · 4º período (noturno)',
       factLang: 'Idiomas', langs: 'Português (nativo) · Inglês (intermediário, leitura técnica)',
       ghTitle: 'No GitHub', ghRepos: 'repositórios públicos', ghFollowers: 'seguidores', ghUpdated: 'última atualização',
       ghNote: 'Dados carregados ao vivo da API do GitHub', ghError: 'Não foi possível carregar os dados do GitHub agora.', ghLoading: 'Carregando dados do GitHub…',
@@ -63,12 +63,12 @@
     en: {
       nav: [['sobre', 'About'], ['experiencia', 'Experience'], ['projetos', 'Projects'], ['evolucao', 'Journey'], ['habilidades', 'Skills'], ['certificados', 'Certificates'], ['contato', 'Contact']],
       status: 'Open to opportunities · hybrid or remote',
-      role: 'Software Developer',
-      typed: ['Web systems', 'APIs and back end', 'AI automation', 'Research at LNCC'],
-      lede: 'Information and Communication Technology student at Faeterj Petrópolis. I build web systems, APIs and AI-powered automations, backed by three years of hands-on e-commerce operations.',
+      role: 'Software and Automation Developer',
+      typed: ['Back-end development', 'REST APIs and databases', 'AI automation', 'Research at LNCC'],
+      lede: 'Information and Communication Technology student at Faeterj Petrópolis. I build web applications, REST APIs and databases in undergraduate research at LNCC and at PLG Tecnologia, the startup I co-founded.',
       ctaProjects: 'See projects', ctaCv: 'View résumé', ctaContact: 'Contact',
       chipA: ['Now', 'Undergraduate research at LNCC'], chipB: ['Based in', 'Petrópolis, Brazil'],
-      stats: [['8.61', 'GPA (out of 10)'], ['1st', 'place at Petrópolis Innovation 2023'], ['3+', 'years in e-commerce operations'], ['940', 'on the ENEM essay (out of 1000)']],
+      stats: [['LNCC', 'undergraduate research in web development'], ['6', 'research, innovation and web projects'], ['1st', 'place at the Petrópolis Innovation hackathon 2023'], ['8.61', 'GPA in Information Technology (out of 10)']],
       aboutEyebrow: 'About', aboutTitle: 'Who I am',
       about: [
         "I'm <strong>Bruna</strong>, from Petrópolis, Brazil. I study Information and Communication Technology at Faeterj and I like turning real problems into systems that work.",
@@ -76,7 +76,7 @@
         'My path in tech started early, with a hackathon win in high school. Since then I’ve kept adding innovation projects, competitions and a lot of code.'
       ],
       factObjective: 'Goal', objective: 'An IT role: software development, process automation or technical support.',
-      factEdu: 'Education', edu: 'Information and Communication Technology · Faeterj Petrópolis · 3rd semester (evening) · expected Dec 2027',
+      factEdu: 'Education', edu: 'Information and Communication Technology · Faeterj Petrópolis · 4th semester (evening)',
       factLang: 'Languages', langs: 'Portuguese (native) · English (intermediate, technical reading)',
       ghTitle: 'On GitHub', ghRepos: 'public repositories', ghFollowers: 'followers', ghUpdated: 'last update',
       ghNote: 'Live data from the GitHub API', ghError: 'Could not load GitHub data right now.', ghLoading: 'Loading GitHub data…',
@@ -101,7 +101,7 @@
 
   const EXP = [
     { when: { pt: 'set 2026 – atual', en: 'Sep 2026 – now' }, tag: { pt: 'Pesquisa', en: 'Research' },
-      title: { pt: 'Pesquisadora de Iniciação Científica', en: 'Undergraduate Researcher' },
+      title: { pt: 'Pesquisadora de Iniciação Científica Voluntária', en: 'Volunteer Undergraduate Researcher' },
       org: 'LNCC · Laboratório Nacional de Computação Científica',
       desc: { pt: 'Projeto em bioeconomia e sustentabilidade, em parceria com UFRJ, UFPE e UFRRJ. Desenvolvo a aplicação web oficial do projeto.', en: 'Bioeconomy and sustainability project in partnership with UFRJ, UFPE and UFRRJ. I build the project’s official web application.' },
       items: { pt: ['Arquitetura da aplicação: front-end, back-end e banco de dados', 'Desenvolvimento e integração de APIs entre os componentes', 'Organização de conteúdos científicos para o ambiente digital', 'Documentação técnica e acompanhamento das etapas', 'Trabalho com pesquisadores de várias instituições'],
@@ -116,8 +116,8 @@
       title: { pt: 'Analista de Operações de E-commerce', en: 'E-commerce Operations Analyst' },
       org: 'B2T Comércio Importação e Exportação',
       desc: { pt: 'Gestão e otimização das operações de e-commerce com ERP, marketplaces e ferramentas de IA.', en: 'Running and improving e-commerce operations with ERP, marketplaces and AI tools.' },
-      items: { pt: ['Prompts e agentes de IA para criar, atualizar e administrar anúncios', 'Automação de rotinas operacionais e comerciais', 'Administração de dados no ERP e nos marketplaces', 'Análise de indicadores para achar gargalos e melhorias', 'Ponte entre as áreas comercial, operacional e de TI'],
-               en: ['Prompts and AI agents to create, update and manage listings', 'Automating operational and sales routines', 'Managing data across ERP and marketplaces', 'Analyzing metrics to find bottlenecks and improvements', 'Bridging sales, operations and IT'] } }
+      items: { pt: ['Agentes de IA e engenharia de prompt para criar e atualizar anúncios: de 35 para 10 minutos por anúncio', 'Mais de 4 fluxos entre ERP, marketplaces e setores internos redesenhados, sem retrabalho manual', 'Gestão de SKUs no ERP e em 7 marketplaces: preço, estoque e cadastro consistentes', 'Análise de indicadores e resolução de problemas de sistemas e integrações', 'Ponte entre as áreas comercial, operacional e de TI, traduzindo necessidades em requisitos'],
+               en: ['AI agents and prompt engineering to create and update listings: from 35 to 10 minutes per listing', 'Redesigned 4+ workflows across ERP, marketplaces and internal teams, removing manual rework', 'SKU management across the ERP and 7 marketplaces: consistent pricing, stock and product data', 'Analyzing metrics and troubleshooting systems and integrations', 'Bridging sales, operations and IT, turning business needs into requirements'] } }
   ];
 
   const PROJ = [
@@ -131,7 +131,7 @@
       title: { pt: 'Enertrix', en: 'Enertrix' },
       short: { pt: 'Plataforma para gestão inteligente de energia distribuída: monitoramento, análise de dados e apoio à decisão.', en: 'A platform for smarter distributed-energy management: monitoring, data analysis and decision support.' },
       tech: ['Arquitetura de software', 'Análise de dados', 'Pitch'],
-      what: { pt: ['Definição do problema e proposta de valor', 'Desenho da arquitetura e modelagem de funcionalidades', 'Construção do pitch e apresentação para especialistas do setor', 'Trabalho em equipe com metodologia de inovação (Ideathon Quintessa)'], en: ['Problem definition and value proposition', 'Architecture design and feature modeling', 'Pitch and presentation to energy-sector experts', 'Teamwork using an innovation methodology (Quintessa Ideathon)'] },
+      what: { pt: ['Definição do problema e proposta de valor', 'Desenvolvido com a PLG Tecnologia', 'Desenho da arquitetura e modelagem de funcionalidades', 'Construção do pitch e apresentação para especialistas do setor', 'Trabalho em equipe com metodologia de inovação (Ideathon Quintessa)'], en: ['Problem definition and value proposition', 'Built with PLG Tecnologia', 'Architecture design and feature modeling', 'Pitch and presentation to energy-sector experts', 'Teamwork using an innovation methodology (Quintessa Ideathon)'] },
       links: [] },
     { id: 'renovalixo', cat: 'inovacao', year: '2023', highlight: { pt: '1º lugar entre equipes de 11 escolas', en: '1st place among teams from 11 schools' },
       title: { pt: 'RenovaLixo', en: 'RenovaLixo' },
@@ -186,7 +186,9 @@
     { year: '2026', type: 'event', title: { pt: 'Seminário em Arquiteturas e Protocolos Computacionais', en: 'Seminar on Computer Architectures and Protocols' }, org: { pt: 'Faeterj Petrópolis', en: 'Faeterj Petrópolis' } },
     { year: '2026', type: 'cert', title: { pt: 'Programação em C, C++, Python, Java e C#', en: 'Programming in C, C++, Python, Java and C#' }, org: { pt: 'Prof. Nelio Alves · em andamento', en: 'Prof. Nelio Alves · in progress' } },
     { year: '2023', type: 'award', title: { pt: '1º lugar · Petrópolis Innovation', en: '1st place · Petrópolis Innovation' }, org: { pt: 'SOS Serra e JA Rio de Janeiro', en: 'SOS Serra and JA Rio de Janeiro' } },
-    { year: '2023', type: 'event', title: { pt: 'Findinexa Brasil', en: 'Findinexa Brasil' }, org: { pt: 'Fórum internacional de empreendedorismo jovem', en: 'International youth entrepreneurship forum' } }
+    { year: '2023', type: 'event', title: { pt: 'Findinexa Brasil', en: 'Findinexa Brasil' }, org: { pt: 'Fórum internacional de empreendedorismo jovem', en: 'International youth entrepreneurship forum' } },
+    { type: 'cert', title: { pt: 'Imersão Engenharia de Software: Dev na Era da IA', en: 'Software Engineering Immersion: Developing in the AI Era' }, org: 'Alura e Google for Startups' },
+    { type: 'cert', title: { pt: 'Algoritmos e Programação Orientada a Objetos com Swift', en: 'Algorithms and Object-Oriented Programming with Swift' }, org: 'Instituto de Pesquisas ELDORADO' }
   ];
   const CERT_TYPES = {
     cert: { name: { pt: 'Certificados', en: 'Certificates' }, icon: 'cert' },
@@ -196,9 +198,9 @@
 
   const SKILLS = [
     { id: 'lang', name: { pt: 'Linguagens', en: 'Languages' }, desc: { pt: 'Base de programação usada na faculdade e nos projetos.', en: 'Programming foundations from college and projects.' },
-      items: [['Java', 2], ['Python', 2], ['JavaScript', 2], ['SQL', 3], ['TypeScript', 1], ['C++', 2], ['C', 1], ['C#', 1], ['HTML e CSS', 2]] },
+      items: [['Java', 2], ['Python', 2], ['JavaScript', 2], ['SQL', 3], ['TypeScript', 1], ['C++', 2], ['C', 1], ['C#', 1], ['HTML e CSS', 2], ['Swift', 1]] },
     { id: 'data', name: { pt: 'Dados e APIs', en: 'Data and APIs' }, desc: { pt: 'Persistência, integração e comunicação entre sistemas.', en: 'Persistence, integration and communication between systems.' },
-      items: [['SQL', 3], ['PostgreSQL', 2], ['Modelagem de dados', 2], ['APIs REST', 2], ['Integração de sistemas', 3], ['Node.js e NestJS', 1]] },
+      items: [['SQL', 3], ['PostgreSQL', 2], ['Modelagem de dados', 2], ['Estruturas de dados', 1], ['APIs REST', 2], ['Integração de sistemas', 3], ['Node.js e NestJS', 1]] },
     { id: 'ai', name: { pt: 'IA e automação', en: 'AI and automation' }, desc: { pt: 'Uso diário no trabalho para automatizar rotinas.', en: 'Used daily at work to automate routines.' },
       items: [['LLMs', 3], ['Agentes de IA', 3], ['Engenharia de prompt', 3], ['Automação de processos', 3]] },
     { id: 'infra', name: { pt: 'Sistemas e infraestrutura', en: 'Systems and infrastructure' }, desc: { pt: 'Ambientes, hardware e sistemas de gestão.', en: 'Environments, hardware and business systems.' },
@@ -244,6 +246,7 @@
               <h1>Bruna <span>Pontes Leal</span></h1>
               <p class="typed" aria-label="${esc(t.typed.join(', '))}"><span id="typed" aria-hidden="true"></span><span class="typed__cursor" aria-hidden="true"></span></p>
               <p class="hero__lede">${t.lede}</p>
+              <div class="techs hero__techs">${['Java', 'Python', 'JavaScript', 'Node.js', 'SQL', 'APIs REST', 'Git'].map(x => `<span>${x}</span>`).join('')}</div>
               <div class="hero__actions">
                 <a class="btn btn--primary" href="#projetos">${t.ctaProjects} ${ICON.down}</a>
                 <button class="btn" type="button" data-action="cv">${ICON.doc} ${t.ctaCv}</button>
@@ -397,7 +400,7 @@
             ${visible.map(c => `
               <div class="panel cert spot reveal ${c.type === 'award' ? 'cert--award' : ''}">
                 <span class="cert__icon">${ICON[CERT_TYPES[c.type].icon]}</span>
-                <div><span class="cert__year">${c.year}</span><h3>${L(c.title)}</h3><p>${L(c.org)}</p></div>
+                <div>${c.year ? `<span class="cert__year">${c.year}</span>` : ''}<h3>${L(c.title)}</h3><p>${L(c.org)}</p></div>
               </div>`).join('')}
           </div>
         </div>
@@ -725,6 +728,7 @@
   }, { passive: true });
   window.addEventListener('resize', updateScroll);
 
+  document.getElementById('year').textContent = new Date().getFullYear();
   render();
 
   // O conteúdo é criado por JavaScript, então o navegador não encontra a âncora (#secao) sozinho no carregamento.
