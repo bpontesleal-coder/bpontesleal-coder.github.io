@@ -40,14 +40,6 @@
 | Certificados | Cursos, eventos e reconhecimentos |
 | Contato | E-mail, LinkedIn e GitHub |
 
-## Como executar
-
-```bash
-git clone https://github.com/bpontesleal-coder/bpontesleal-coder.github.io.git
-```
-
-Abra o `index.html` no navegador. Para atualizar o currículo, substitua o arquivo `curriculo-bruna-pontes-leal.pdf`. O conteúdo fica nos objetos `T`, `EXP`, `PROJ`, `STEPS`, `CERTS` e `SKILLS`, no `script.js`: para atualizar o portfólio, basta editar esses dados.
-
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/bruna-pontes-leal/) · [E-mail](mailto:bpontesleal@gmail.com) · [GitHub](https://github.com/bpontesleal-coder)
